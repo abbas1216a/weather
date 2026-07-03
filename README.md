@@ -34,7 +34,7 @@ To publish this page on GitHub Pages:
 Your page will be available at:
 
 ```
-https://<USERNAME>.github.io/<REPO_NAME>/weather-forecast/
+https://abbas1216a.github.io/weather/weather-forecast/
 ```
 
-Replace `<USERNAME>` and `<REPO_NAME>` with your GitHub account and repository name.
+Replace `abbas1216a` and `weather` with your GitHub account and repository name.
