@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Weather Forecast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Weather Forecast</p>
+        <h1>Modern Weather for Every City</h1>
+        <p>Get live weather and a sleek 7-day forecast with elegant glass cards, city search, and fast loading.</p>
+
+        <form id="search-form" class="search-form">
+          <label for="city-input" class="sr-only">City name</label>
+          <input id="city-input" type="search" placeholder="Search city, e.g. London" autocomplete="off" required />
+          <button type="submit">Search</button>
+        </form>
+        <p class="hint">Try: London, Tokyo, Nairobi, Sydney.</p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <span id="big-icon">☁️</span>
+            <span id="big-label">Welcome</span>
+          </div>
+          <div class="hero-card-body">
+            <div class="hero-temp">
+              <span id="current-temp">--°C</span>
+              <small id="current-description">Search a city to start</small>
+            </div>
+            <div class="hero-details">
+              <strong id="current-location">Weather Forecast</strong>
+              <time id="current-date">Updated instantly</time>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="weather-summary">
+        <article class="tile">
+          <span>High</span>
+          <strong id="high-temp">--°C</strong>
+        </article>
+        <article class="tile">
+          <span>Low</span>
+          <strong id="low-temp">--°C</strong>
+        </article>
+        <article class="tile">
+          <span>Wind</span>
+          <strong id="wind-speed">-- km/h</strong>
+        </article>
+        <article class="tile">
+          <span>Sunrise</span>
+          <strong id="sunrise">--:--</strong>
+        </article>
+        <article class="tile">
+          <span>Sunset</span>
+          <strong id="sunset">--:--</strong>
+        </article>
+      </section>
+
+      <section class="hourly-section">
+        <h2>Hourly Forecast</h2>
+        <div class="hourly-grid" id="hourly-grid">
+          <article class="hourly-card placeholder">
+            <p>Hourly forecast will appear here.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="daily-section">
+        <h2>7-Day Forecast</h2>
+        <div class="forecast-grid" id="forecast-grid">
+          <article class="forecast-card placeholder">
+            <p>Search a city to view the 7-day weather forecast.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="attribution">
+        <p>Weather data powered by Open-Meteo. No API key required.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
